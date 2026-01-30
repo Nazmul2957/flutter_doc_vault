@@ -1,6 +1,5 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_doc_vault/data/models/file_list_model.dart';
-
 import '../../../core/utils/file_size_utils.dart';
 
 class FileDetailsScreen extends StatelessWidget {
